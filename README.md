@@ -2,8 +2,9 @@ FlasHelperV101A.zip (v1.0.1A)
 
 ## 🛡️ Security & VirusTotal Verification (보안 검증)
 - **VirusTotal Scan Result:** `0 / 66` Clean (No security vendors flagged this file as malicious)
-- **SHA-256 (`FlasHelperV101A.zip`):** `256e58a0980245143f226b0efdf4e5a131731ffe9fdbfaadc5c85206444c2b83`
-- **VirusTotal Report:** https://www.virustotal.com/gui/file/256e58a0980245143f226b0efdf4e5a131731ffe9fdbfaadc5c85206444c2b83
+- **SHA-256 (`FlasHelperV101A.zip`):** `e6532264705ab045e54dd44c551a39f05086243a81bed4e60e68df3475e30699`
+- **VirusTotal Report:** https://www.virustotal.com/gui/file/e6532264705ab045e54dd44c551a39f05086243a81bed4e60e68df3475e30699
+- **Official Repository / Release:** https://github.com/flashelper/FlasHelperV101A/
 - 본 소프트웨어는 전역 단축키 및 입력 자동화 기능을 포함하고 있으나, 모든 주요 백신 엔진에서 안전성을 검증받았습니다.
 - This software includes global hotkey and input automation features, but its safety has been verified by all major antivirus engines.
 
@@ -32,13 +33,13 @@ FlasHelperV101A.zip (v1.0.1A)
 ## 🚀 설치 및 실행 방법 / Installation & Usage
 [KO]
 1. 다운로드한 압축 파일(`.zip`)의 압축을 원하는 폴더에 모두 해제합니다.
-   (중요: 실행 파일인 `FlasHelperV101A.exe`만 단독으로 빼내지 마시고, 동봉된 `.dll` 파일 및 `Languages`, `Config` 폴더가 같은 경로에 있어야 합니다.)
+   (중요: 실행 파일인 `FlasHelperV101A.exe`만 단독으로 빼내지 마시고, 동봉된 `.dll` 파일과 함께 유지하세요. `Languages` 및 `Config` 폴더는 최초 실행 시 자동으로 생성됩니다.)
 2. **`FlasHelperV101A.exe`**를 더블클릭하여 실행합니다.
 3. 첫 실행 시 OS 언어를 자동으로 감지하며, 고급 설정 팝업에서 언어를 변경할 수 있습니다.
 
 [EN]
 1. Extract all contents of the `.zip` archive into a folder.
-   (Important: Do not move `FlasHelperV101A.exe` alone; keep all `.dll` files and the `Languages` / `Config` folders in the same directory.)
+   (Important: Do not move `FlasHelperV101A.exe` alone; keep it together with all bundled `.dll` files. The `Languages` and `Config` folders are created automatically on first launch.)
 2. Double-click **`FlasHelperV101A.exe`** to launch.
 3. The application automatically detects your OS language on first launch, and you can switch languages anytime in the settings menu.
 
@@ -49,14 +50,14 @@ FlasHelperV101A.zip (v1.0.1A)
 - 다중 슬롯 자동화: 동시 실행, 순차 실행, 연속 실행 모드 지원
 - 타임라인 매크로 에디터: 키보드/마우스 녹화, 조건 분기(`If`, `While`, `Until`, `Goto`, `Loop`), 배타적 실행 구간(`Exclusive Zone`) 제어
 - 화면 인식 조건: 특정 좌표 RGB 색상 일치/불일치 및 화면 영역 이미지 유사도 매칭
-- 편의 기능 및 안전 장치: 비상 정지 단축키(기본값 F7), 화면 모서리 오류 방지 기능, 미니 모드(Ctrl + 2), 클릭 투명 모드(Ctrl + 3), 12가지 테마 지원
+- 편의 기능 및 안전 장치: 비상 정지 단축키(기본값 F7), 화면 모서리 오류 방지 기능, 미니 모드(Ctrl + 2), **클릭 투명 모드(Ctrl + 3 — 고급 설정에서 활성화/체크 후 사용 가능)**, 12가지 테마 지원
 - 다국어 지원(12개 언어): 한국어, 영어, 일본어, 중국어 간체, 인도네시아어, 프랑스어, 중국어 번체, 독일어, 스페인어, 포르투갈어(브라질), 러시아어, 베트남어
 
 [EN]
 - Multi-Slot Automation: Supports simultaneous, sequential, and continuous execution modes
 - Timeline Macro Editor: Keyboard/mouse recording, conditional branching (`If`, `While`, `Until`, `Goto`, `Loop`), and `Exclusive Zone` synchronization
 - Screen Recognition: RGB color match/mismatch detection at specific coordinates and screen region image similarity matching
-- Convenience & Safety Features: Emergency Stop hotkey (default F7), screen-corner fail-safe, Mini Mode (Ctrl + 2), Click-Through Mode (Ctrl + 3), and 12 themes
+- Convenience & Safety Features: Emergency Stop hotkey (default F7), screen-corner fail-safe, Mini Mode (Ctrl + 2), **Click-Through Mode (Ctrl + 3 — available after enabling/checking the option in Advanced Settings)**, and 12 themes
 - Multi-Language Support (12 Languages): Korean, English, Japanese, Simplified Chinese, Indonesian, French, Traditional Chinese, German, Spanish, Portuguese (Brazil), Russian, and Vietnamese
 
 ---
@@ -64,7 +65,7 @@ FlasHelperV101A.zip (v1.0.1A)
 ## ⚠️ 이용 안내 및 면책 조항 / Notice & Disclaimer
 [KO] 본 소프트웨어는 단순 반복 작업의 효율을 높이기 위한 범용 업무 자동화 도구입니다. 본 프로그램을 사용하여 발생하는 모든 결과에 대한 책임은 사용자 본인에게 있으며, 온라인 게임이나 특정 웹사이트의 이용약관(ToS)을 위반하는 용도로 사용하는 것을 엄격히 금지합니다. 개발자는 사용자의 약관 위반 및 이로 인한 계정 제재, 법적 분쟁, 데이터 손실 등에 대해 어떠한 책임도 지지 않습니다.
 
-[EN] This software is a general-purpose automation tool designed to improve productivity for repetitive tasks. Users are solely responsible for how they use this software. Using this tool in violation of the Terms of Service (ToS) of any third-party software, websites, or online games is strictly prohibited. The developer assumes no liability for any account bans, legal disputes, or damages resulting from the misuse of this software.
+[EN] This software is a general-purpose automation tool designed to improve productivity for repetitive tasks. Users are solely responsible for how they use this software. Using this tool in violation of the Terms of Service (ToS) of any third-party software, websites, or online games is strictly prohibited. The developer assumes no liability for any account bans, legal disputes, data loss, or damages resulting from the misuse of this software.
 
 ---
 
