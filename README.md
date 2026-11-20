@@ -19,14 +19,14 @@ FlasHelperV101A.zip (v1.0.1A)
 - 필수 런타임: .NET Desktop Runtime 8.0 이상 (반드시 **x86** 버전 설치)
   - 64비트(x64) Windows 사용자라도 본 프로그램은 32비트(x86) 호환 빌드로 배포되므로, **x86**용 .NET Desktop Runtime이 설치되어 있어야 실행됩니다.
   - 이미 PC에 `.NET 8.0 / 9.0 / 10.0 / 11.0 (x86)` Desktop Runtime 중 하나라도 설치되어 있다면 추가 설치 없이 바로 실행됩니다.
-- 👉 다운로드: https://dotnet.microsoft.com/ko-kr/download/dotnet/8.0
+- 👉 다운로드: https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-aspnetcore-8.0.34-windows-x86-installer
 
 [EN]
 - OS: Windows 10 / Windows 11 (Both 32-bit & 64-bit supported)
 - Required Runtime: .NET Desktop Runtime 8.0 or higher (**x86** version required)
   - Even on 64-bit Windows, this application runs in 32-bit (x86) mode for maximum compatibility. Please ensure the **x86** version of .NET Desktop Runtime is installed.
   - If any x86 Desktop Runtime (`.NET 8.0 / 9.0 / 10.0 / 11.0`) is already installed on your PC, the application will launch directly without additional installation.
-- 👉 Download: https://dotnet.microsoft.com/en-us/download/dotnet/8.0
+- 👉 Download: https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-8.0.34-windows-x86-installer
 
 ---
 
